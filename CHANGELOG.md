@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.4.4 (December 8, 2026)
+
+### Features
+
+- Routes (public beta): Nodes can now act as subnet routers or exit nodes, giving other nodes access to private subnets or sending their internet traffic through a chosen node.
+- DNS is now stable and out of public beta.
+
 ## v0.3.3 (September 16, 2026)
 
 ### Features
